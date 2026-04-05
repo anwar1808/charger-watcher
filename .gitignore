@@ -1,0 +1,4 @@
+.build/
+*.xcodeproj/
+*.o
+*.d
